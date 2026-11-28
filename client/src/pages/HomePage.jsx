@@ -15,6 +15,7 @@ import {
   Loader2
 } from 'lucide-react';
 import Navbar from '../components/common/Navbar.jsx';
+import { LogoMark } from '../components/common/Logo.jsx';
 import { usePlatformBusinesses } from '../hooks/usePlatformBusinesses.js';
 
 // Mapeo de slugs seed → ícono (fallback: Store)
@@ -255,7 +256,10 @@ export default function HomePage() {
       </main>
 
       <footer className="border-t border-slate-800 py-6 text-center text-xs text-slate-500">
-        <p>TurnoFlow © {new Date().getFullYear()} — SaaS Multi-Tenant de Turnos &amp; Fila Virtual</p>
+        <p className="inline-flex items-center justify-center gap-2">
+          <LogoMark className="w-4 h-4" />
+          <span>TurnoFlow © {new Date().getFullYear()} — SaaS Multi-Tenant de Turnos &amp; Fila Virtual</span>
+        </p>
       </footer>
     </div>
   );

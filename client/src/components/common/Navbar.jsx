@@ -1,26 +1,15 @@
 import { Link } from 'react-router-dom';
-import { ShieldCheck, Calendar, Zap } from 'lucide-react';
+import { ShieldCheck, Calendar } from 'lucide-react';
 import ConnectionBadge from './ConnectionBadge.jsx';
+import Logo from './Logo.jsx';
 
 export default function Navbar({ businessSlug, businessName, showAdminLink = true }) {
   return (
     <header className="sticky top-0 z-30 border-b border-slate-800 bg-slate-950/80 backdrop-blur-md">
       <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
         {/* Logo y Nombre */}
-        <Link to="/" className="flex items-center gap-2 group">
-          <div className="w-9 h-9 rounded-lg bg-blue-600 flex items-center justify-center text-white font-black shadow-lg shadow-blue-500/20 group-hover:bg-blue-500 transition-colors">
-            <Zap className="w-5 h-5 text-amber-300 fill-amber-300" />
-          </div>
-          <div>
-            <span className="text-lg font-bold tracking-tight text-white flex items-center gap-1.5">
-              Turno<span className="text-blue-400">Flow</span>
-            </span>
-            {businessName && (
-              <p className="text-xs text-slate-400 truncate max-w-[160px] sm:max-w-xs font-medium">
-                {businessName}
-              </p>
-            )}
-          </div>
+        <Link to="/" className="group">
+          <Logo subtitle={businessName} />
         </Link>
 
         {/* Acciones y Estado en Vivo */}

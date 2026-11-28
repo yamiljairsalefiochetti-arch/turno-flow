@@ -2,6 +2,7 @@ import { useState, useEffect, useRef, useCallback } from 'react';
 import { useParams } from 'react-router-dom';
 import { getDisplayQueue } from '../services/api.js';
 import { getSocket, joinBusinessQueue, leaveBusinessQueue } from '../services/socket.js';
+import { LogoMark } from '../components/common/Logo.jsx';
 import {
   Tv,
   Maximize,
@@ -371,7 +372,10 @@ export default function DisplayPage() {
               <Sparkles className="w-4 h-4 text-amber-400" />
               Sincronizado en tiempo real
             </span>
-            <span>TurnoFlow Pantalla TV</span>
+            <span className="flex items-center gap-2 font-semibold text-slate-300">
+              <LogoMark className="w-5 h-5" />
+              TurnoFlow Pantalla TV
+            </span>
           </div>
         </section>
 
